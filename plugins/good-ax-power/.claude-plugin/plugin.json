@@ -4,8 +4,18 @@
     "url": "https://github.com/esthor"
   },
   "description": "Check a charger against a specific laptop or console and port split.",
+  "displayName": "Good.ax Power Check",
+  "documentationUrl": "https://github.com/esthor/venture-skills/tree/main/plugins/good-ax-power",
   "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/good-ax-power",
+  "keywords": [
+    "charger",
+    "USB-C",
+    "compatibility"
+  ],
   "name": "good-ax-power",
+  "privacyPolicyUrl": "https://github.com/esthor/venture-skills/blob/main/PRIVACY.md",
   "repository": "https://github.com/esthor/venture-skills",
-  "version": "1.0.0"
+  "supportUrl": "https://github.com/esthor/venture-skills/issues",
+  "termsOfServiceUrl": "https://github.com/esthor/venture-skills/blob/main/LICENSE",
+  "version": "1.0.1"
 }

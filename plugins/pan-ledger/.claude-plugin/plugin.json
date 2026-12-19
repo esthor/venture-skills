@@ -4,8 +4,18 @@
     "url": "https://github.com/esthor"
   },
   "description": "Compare dated cookware offers for the same model and find the price at which waiting pays.",
+  "displayName": "Pan Ledger Price Check",
+  "documentationUrl": "https://github.com/esthor/venture-skills/tree/main/plugins/pan-ledger",
   "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/pan-ledger",
+  "keywords": [
+    "cookware",
+    "shipping",
+    "comparison"
+  ],
   "name": "pan-ledger",
+  "privacyPolicyUrl": "https://github.com/esthor/venture-skills/blob/main/PRIVACY.md",
   "repository": "https://github.com/esthor/venture-skills",
-  "version": "1.0.0"
+  "supportUrl": "https://github.com/esthor/venture-skills/issues",
+  "termsOfServiceUrl": "https://github.com/esthor/venture-skills/blob/main/LICENSE",
+  "version": "1.0.1"
 }

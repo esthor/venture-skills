@@ -4,8 +4,18 @@
     "url": "https://github.com/esthor"
   },
   "description": "Map a redacted job description to evidence gaps without inventing experience.",
+  "displayName": "Fieldnote Application Evidence",
+  "documentationUrl": "https://github.com/esthor/venture-skills/tree/main/plugins/fieldnote-evidence",
   "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/fieldnote-evidence",
+  "keywords": [
+    "resume",
+    "evidence",
+    "job application"
+  ],
   "name": "fieldnote-evidence",
+  "privacyPolicyUrl": "https://github.com/esthor/venture-skills/blob/main/PRIVACY.md",
   "repository": "https://github.com/esthor/venture-skills",
-  "version": "1.0.0"
+  "supportUrl": "https://github.com/esthor/venture-skills/issues",
+  "termsOfServiceUrl": "https://github.com/esthor/venture-skills/blob/main/LICENSE",
+  "version": "1.0.1"
 }

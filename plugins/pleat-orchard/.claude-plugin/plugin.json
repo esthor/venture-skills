@@ -4,8 +4,18 @@
     "url": "https://github.com/esthor"
   },
   "description": "Give one spoiler-light hint for a specific Pleat Orchard grove and fold state.",
+  "displayName": "Pleat Orchard Hints",
+  "documentationUrl": "https://github.com/esthor/venture-skills/tree/main/plugins/pleat-orchard",
   "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/pleat-orchard",
+  "keywords": [
+    "puzzle",
+    "folds",
+    "hints"
+  ],
   "name": "pleat-orchard",
+  "privacyPolicyUrl": "https://github.com/esthor/venture-skills/blob/main/PRIVACY.md",
   "repository": "https://github.com/esthor/venture-skills",
-  "version": "1.0.0"
+  "supportUrl": "https://github.com/esthor/venture-skills/issues",
+  "termsOfServiceUrl": "https://github.com/esthor/venture-skills/blob/main/LICENSE",
+  "version": "1.0.1"
 }

@@ -4,8 +4,18 @@
     "url": "https://github.com/esthor"
   },
   "description": "Convert spoken-word podcast cut notes into a ripple edit sheet with corrected chapter times.",
+  "displayName": "Splice Lantern Edit Sheet",
+  "documentationUrl": "https://github.com/esthor/venture-skills/tree/main/plugins/splice-lantern",
   "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/splice-lantern",
+  "keywords": [
+    "podcast",
+    "chapters",
+    "timestamps"
+  ],
   "name": "splice-lantern",
+  "privacyPolicyUrl": "https://github.com/esthor/venture-skills/blob/main/PRIVACY.md",
   "repository": "https://github.com/esthor/venture-skills",
-  "version": "1.0.0"
+  "supportUrl": "https://github.com/esthor/venture-skills/issues",
+  "termsOfServiceUrl": "https://github.com/esthor/venture-skills/blob/main/LICENSE",
+  "version": "1.0.1"
 }

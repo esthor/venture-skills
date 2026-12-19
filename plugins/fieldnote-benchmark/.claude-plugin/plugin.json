@@ -4,8 +4,18 @@
     "url": "https://github.com/esthor"
   },
   "description": "Normalize public home-service quotes into a source-backed comparison for up to three competitors.",
+  "displayName": "Fieldnote Benchmark",
+  "documentationUrl": "https://github.com/esthor/venture-skills/tree/main/plugins/fieldnote-benchmark",
   "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/fieldnote-benchmark",
+  "keywords": [
+    "quotes",
+    "home services",
+    "comparison"
+  ],
   "name": "fieldnote-benchmark",
+  "privacyPolicyUrl": "https://github.com/esthor/venture-skills/blob/main/PRIVACY.md",
   "repository": "https://github.com/esthor/venture-skills",
-  "version": "1.0.0"
+  "supportUrl": "https://github.com/esthor/venture-skills/issues",
+  "termsOfServiceUrl": "https://github.com/esthor/venture-skills/blob/main/LICENSE",
+  "version": "1.0.1"
 }
