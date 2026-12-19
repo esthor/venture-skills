@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Erik Thorelli",
+    "url": "https://github.com/esthor"
+  },
+  "description": "Normalize public home-service quotes into a source-backed comparison for up to three competitors.",
+  "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/fieldnote-benchmark",
+  "name": "fieldnote-benchmark",
+  "repository": "https://github.com/esthor/venture-skills",
+  "version": "1.0.0"
+}

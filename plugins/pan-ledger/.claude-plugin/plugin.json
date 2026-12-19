@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Erik Thorelli",
+    "url": "https://github.com/esthor"
+  },
+  "description": "Compare dated cookware offers for the same model and find the price at which waiting pays.",
+  "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/pan-ledger",
+  "name": "pan-ledger",
+  "repository": "https://github.com/esthor/venture-skills",
+  "version": "1.0.0"
+}

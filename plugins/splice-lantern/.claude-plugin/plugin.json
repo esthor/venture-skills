@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Erik Thorelli",
+    "url": "https://github.com/esthor"
+  },
+  "description": "Convert spoken-word podcast cut notes into a ripple edit sheet with corrected chapter times.",
+  "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/splice-lantern",
+  "name": "splice-lantern",
+  "repository": "https://github.com/esthor/venture-skills",
+  "version": "1.0.0"
+}

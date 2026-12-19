@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Erik Thorelli",
+    "url": "https://github.com/esthor"
+  },
+  "description": "Check a charger against a specific laptop or console and port split.",
+  "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/good-ax-power",
+  "name": "good-ax-power",
+  "repository": "https://github.com/esthor/venture-skills",
+  "version": "1.0.0"
+}

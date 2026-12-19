@@ -1,0 +1,40 @@
+{
+  "description": "Specialized offline tools for shopping, editing, games and research.",
+  "name": "venture-skills",
+  "owner": {
+    "name": "Erik Thorelli",
+    "url": "https://github.com/esthor"
+  },
+  "plugins": [
+    {
+      "description": "Check a charger against a specific laptop or console and port split.",
+      "name": "good-ax-power",
+      "source": "./plugins/good-ax-power"
+    },
+    {
+      "description": "Normalize public home-service quotes into a source-backed comparison for up to three competitors.",
+      "name": "fieldnote-benchmark",
+      "source": "./plugins/fieldnote-benchmark"
+    },
+    {
+      "description": "Compare dated cookware offers for the same model and find the price at which waiting pays.",
+      "name": "pan-ledger",
+      "source": "./plugins/pan-ledger"
+    },
+    {
+      "description": "Give one spoiler-light hint for a specific Pleat Orchard grove and fold state.",
+      "name": "pleat-orchard",
+      "source": "./plugins/pleat-orchard"
+    },
+    {
+      "description": "Convert spoken-word podcast cut notes into a ripple edit sheet with corrected chapter times.",
+      "name": "splice-lantern",
+      "source": "./plugins/splice-lantern"
+    },
+    {
+      "description": "Map a redacted job description to evidence gaps without inventing experience.",
+      "name": "fieldnote-evidence",
+      "source": "./plugins/fieldnote-evidence"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Erik Thorelli",
+    "url": "https://github.com/esthor"
+  },
+  "description": "Map a redacted job description to evidence gaps without inventing experience.",
+  "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/fieldnote-evidence",
+  "name": "fieldnote-evidence",
+  "repository": "https://github.com/esthor/venture-skills",
+  "version": "1.0.0"
+}

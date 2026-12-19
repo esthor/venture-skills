@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Erik Thorelli",
+    "url": "https://github.com/esthor"
+  },
+  "description": "Give one spoiler-light hint for a specific Pleat Orchard grove and fold state.",
+  "homepage": "https://github.com/esthor/venture-skills/tree/main/plugins/pleat-orchard",
+  "name": "pleat-orchard",
+  "repository": "https://github.com/esthor/venture-skills",
+  "version": "1.0.0"
+}
